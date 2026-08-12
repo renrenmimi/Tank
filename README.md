@@ -1,5 +1,7 @@
 # TANK BATTLE (坦克大战) - Neon Local PvP
 
+**▶ [Play now](https://renrenmimi.github.io/Tank/)** — runs in your browser, nothing to install.
+
 A single-file HTML5 Canvas local PvP tank game inspired by Battle City, reimagined in a cyberpunk neon style.
 
 ## Features
@@ -48,4 +50,4 @@ A single-file HTML5 Canvas local PvP tank game inspired by Battle City, reimagin
 
 ## Live Demo
 
-- `TODO`: add GitHub Pages link here
+- https://renrenmimi.github.io/Tank/
