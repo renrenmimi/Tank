@@ -46,10 +46,4 @@ A single-file HTML5 Canvas local PvP tank game inspired by Battle City, in a neo
 1. Open `index.html` directly in a browser, or
 2. Deploy to GitHub Pages as a static page (no build step required).
 
-## Screenshots
 
-- `TODO`: add gameplay screenshots here
-
-## Live Demo
-
-- https://renrenmimi.github.io/Tank/
