@@ -2,7 +2,7 @@
 
 **▶ [Play now](https://renrenmimi.github.io/Tank/)** — runs in your browser, nothing to install.
 
-A single-file HTML5 Canvas local PvP tank game inspired by Battle City, reimagined in a cyberpunk neon style.
+A single-file HTML5 Canvas local PvP tank game inspired by Battle City, in a neon art style.
 
 ![Neon local PvP — two tanks, destructible walls](docs/screenshot.jpg)
 
@@ -10,7 +10,7 @@ A single-file HTML5 Canvas local PvP tank game inspired by Battle City, reimagin
 
 - 2-player local PvP on one keyboard
 - 60fps requestAnimationFrame game loop with delta-time updates
-- Smooth tank movement with acceleration/deceleration
+- Tank movement with acceleration and deceleration
 - Tank-vs-tank and tank-vs-wall collision
 - Bullet system with wall, tank, and bullet-vs-bullet collision
 - Destructible brick walls + indestructible steel walls
