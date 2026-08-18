@@ -25,7 +25,7 @@ A single-file HTML5 Canvas local PvP tank game inspired by Battle City, in a neo
   - 🔥 Rapid Fire
   - 🛡 Shield
   - 💣 Big Shot
-- Heavy VFX:
+- Visual effects:
   - Particle explosions
   - Shockwaves
   - Screen shake
@@ -44,6 +44,6 @@ A single-file HTML5 Canvas local PvP tank game inspired by Battle City, in a neo
 ## Run / Deploy
 
 1. Open `index.html` directly in a browser, or
-2. Deploy to GitHub Pages as a static page (no build step required).
+2. Deploy to GitHub Pages as a static page.
 
 
