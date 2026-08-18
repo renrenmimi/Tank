@@ -4,6 +4,8 @@
 
 A single-file HTML5 Canvas local PvP tank game inspired by Battle City, reimagined in a cyberpunk neon style.
 
+![Neon local PvP — two tanks, destructible walls](docs/screenshot.jpg)
+
 ## Features
 
 - 2-player local PvP on one keyboard
