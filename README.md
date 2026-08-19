@@ -1,4 +1,4 @@
-# TANK BATTLE (坦克大战) - Neon Local PvP
+# Tank Battle — Neon Local PvP
 
 **▶ [Play now](https://renrenmimi.github.io/Tank/)** — runs in your browser, nothing to install.
 
